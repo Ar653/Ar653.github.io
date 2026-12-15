@@ -1,10 +1,49 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <title>你好你好</title>
-    </head>
-    <body>
-        <h1>今天吃什麼?</h1>
-    </body>
-</html>
+<!-- 左側區域：3個廁所拍照題目 + 完整9項題庫預留 + 破關後的關閉按鈕 -->
+<div class="left-hud">
+  <div class="task-list">
+    <!-- 題目一（示意：已抽中並完成狀態 .completed 可預覽蓋章效果） -->
+    <div class="task-box">
+      <div class="task-header">
+        <span class="task-seal">壹</span>
+        <span class="task-status">待拍攝</span>
+      </div>
+      <p class="task-name">馬桶（坐式／蹲式／免治馬桶座）</p>
+    </div>
+
+    <!-- 題目二 -->
+    <div class="task-box">
+      <div class="task-header">
+        <span class="task-seal">貳</span>
+        <span class="task-status">待拍攝</span>
+      </div>
+      <p class="task-name">鏡子（鏡櫃或壁掛鏡）</p>
+    </div>
+
+    <!-- 題目三 -->
+    <div class="task-box">
+      <div class="task-header">
+        <span class="task-seal">參</span>
+        <span class="task-status">待拍攝</span>
+      </div>
+      <p class="task-name">馬桶刷與馬桶疏通器</p>
+    </div>
+  </div>
+
+  <!-- 完整 9 種廁所物件題庫（預留給未來 JS 隨機抽取 3 項使用） -->
+  <ul id="toilet-task-pool" class="hidden-pool" aria-hidden="true">
+    <li>馬桶（坐式馬桶、蹲式馬桶、免治馬桶座）</li>
+    <li>洗手台（面盆與水龍頭）</li>
+    <li>鏡子（鏡櫃或壁掛鏡）</li>
+    <li>衛生紙（抽取式或捲筒式）</li>
+    <li>洗手乳 / 肥皂</li>
+    <li>牙刷與牙膏</li>
+    <li>洗面乳、沐浴乳、洗髮精</li>
+    <li>垃圾桶（有蓋款式）</li>
+    <li>馬桶刷與馬桶疏通器（通馬桶吸盤）</li>
+  </ul>
+
+  <!-- 左下角：完成3題後出現的「關鬧鐘」按鈕 -->
+  <button class="stop-alarm-btn" title="完成拍照任務後按此關閉鬧鐘">
+    <span>關鬧鐘</span>
+  </button>
+</div>
